@@ -1,0 +1,8 @@
+*.cmi
+*.cmo
+*.cmx
+*.o
+heap
+test
+test_runner
+.DS_Store
