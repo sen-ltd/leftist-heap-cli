@@ -98,3 +98,10 @@ test.ml    — invariants, heapsort, merge, persistence, 300 randomized cases
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/8c5c44aa1d7aac22d357
+- 📝 dev.to: https://dev.to/sendotltd/building-a-leftist-heap-cli-in-ocaml-its-all-merge-a-persistent-immutable-priority-queue-and-48io
+<!-- /sen-publish:links -->
